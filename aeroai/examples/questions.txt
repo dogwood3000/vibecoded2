@@ -1,0 +1,12 @@
+A wing with area 16 m^2 and aspect ratio 8 flies at 60 m/s at sea level with CL = 0.5 and e = 0.9. Find the lift and the induced drag.
+
+For a NACA 2412 airfoil at an angle of attack of 4 degrees, find the lift coefficient and the moment coefficient.
+
+An airplane weighs 2950 lb, wing area 174 ft^2, flying at 120 mph at sea level. Find the lift coefficient.
+
+As aspect ratio increases, induced drag:
+A) increases
+B) decreases
+C) stays the same
+
+Why does a turbulent boundary layer resist separation?

@@ -1,0 +1,39 @@
+The quarter-chord moment coefficient of a positively cambered airfoil is: A) positive B) negative C) zero
+
+Which quantity remains constant along a streamline in inviscid incompressible flow? A) total pressure B) static pressure C) velocity D) temperature
+
+Boundary layer thickness on a flat plate: A) grows with distance from the leading edge B) is constant C) shrinks downstream
+
+Which drag component dominates for a bluff body like a sphere at high Reynolds number? A) skin friction drag B) pressure drag C) induced drag D) wave drag
+
+Downwash on a finite wing causes the effective angle of attack to be: A) larger than the geometric angle B) smaller than the geometric angle C) equal to the geometric angle
+
+The aerodynamic center is defined as the point where: A) the pitching moment is independent of angle of attack B) lift is zero C) pressure is maximum D) the flow separates
+
+Which device increases the stall angle by re-energizing the upper surface boundary layer? A) leading edge slat B) spoiler C) trim tab D) rudder
+
+Stagnation pressure measured by a Pitot tube equals: A) static plus dynamic pressure B) static minus dynamic pressure C) dynamic pressure only D) atmospheric pressure
+
+A higher Reynolds number generally gives: A) a lower skin friction coefficient B) a higher skin friction coefficient C) no change in skin friction coefficient
+
+Ground effect reduces: A) induced drag B) weight C) parasite drag D) thrust
+
+In the isothermal layer of the stratosphere, temperature: A) is constant B) increases rapidly C) decreases rapidly
+
+Which theorem states a vortex filament cannot end in a fluid? A) Helmholtz's theorem B) Bernoulli's theorem C) Buckingham pi theorem D) Pythagorean theorem
+
+Flow separation on an airfoil is most likely in a region of: A) adverse pressure gradient B) favorable pressure gradient C) zero velocity freestream
+
+The Magnus effect is: A) lift on a spinning cylinder or ball B) drag on a flat plate C) heating due to friction D) a shock wave
+
+Elliptic lift distribution gives a span efficiency factor of: A) 0.5 B) 0.8 C) 1.0 D) 2.0
+
+In a convergent duct with incompressible flow the velocity: A) increases B) decreases C) stays constant
+
+Rate of climb depends on: A) excess power divided by weight B) weight divided by wing area C) lift divided by drag only D) altitude only
+
+Increasing the angle of attack below stall will: A) increase the lift coefficient B) decrease the lift coefficient C) not change the lift coefficient
+
+The critical Reynolds number for transition on a flat plate is roughly: A) 5 x 10^5 B) 5 x 10^2 C) 5 x 10^9
+
+Dynamic similarity between a model and full-scale aircraft requires matching: A) Reynolds and Mach numbers B) color C) weight D) engine power

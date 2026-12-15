@@ -1,0 +1,55 @@
+Which of the following increases the maximum lift coefficient of a wing? A) deploying trailing edge flaps B) increasing sweep C) reducing camber D) polishing the surface
+
+The lift coefficient of a finite wing compared to its airfoil at the same angle of attack is: A) higher B) lower C) identical D) zero
+
+Induced drag is primarily a result of: A) skin friction B) flow separation C) wingtip vortices and downwash D) shock waves
+
+Reynolds number represents the ratio of: A) inertial to viscous forces B) pressure to inertial forces C) gravity to inertial forces D) flow speed to speed of sound
+
+Which flow regime has a fuller velocity profile and resists separation better? A) laminar B) turbulent
+
+Where on an airfoil is the pressure coefficient equal to 1? A) at the stagnation point B) at the trailing edge C) at the point of maximum thickness D) in the wake
+
+Dimples on a golf ball reduce drag because they: A) make the boundary layer turbulent and delay separation B) increase skin friction C) make the flow laminar D) increase lift
+
+The minimum induced drag for a given span and lift occurs for a lift distribution that is: A) rectangular B) triangular C) elliptical D) uniform
+
+What happens to the zero-lift angle of attack when flaps are deployed? A) it becomes more negative B) it becomes positive C) it stays the same
+
+According to d'Alembert's paradox, potential flow over a cylinder gives: A) zero drag B) infinite drag C) lift only D) drag only
+
+Which instrument measures airspeed using total and static pressure? A) venturi B) Pitot-static tube C) manometer D) anemometer
+
+In the troposphere temperature: A) increases with altitude B) decreases with altitude C) is constant
+
+The speed of sound in air depends on: A) pressure only B) density only C) temperature only D) velocity
+
+The center of pressure of a symmetric airfoil at small angle of attack is at: A) the leading edge B) the quarter chord C) the mid chord D) the trailing edge
+
+Increasing aspect ratio has what effect on the lift curve slope of a wing? A) increases it B) decreases it C) no effect
+
+Maximum L/D occurs when: A) induced drag equals parasite drag B) induced drag is zero C) parasite drag is zero D) lift is maximum
+
+An airplane flying at 200 ft/s at sea level has a wing area of 300 ft^2 and weight of 15000 lb. Find CL.
+
+At an altitude of 5 km, an aircraft flies at 100 m/s. Find the Mach number and the dynamic pressure.
+
+A flat plate 0.5 m long is in a turbulent flow of 30 m/s at sea level. Calculate the skin friction drag coefficient and the boundary layer thickness at the trailing edge.
+
+The airplane has a drag polar CD = 0.02 + 0.05CL^2, weight 50000 N, wing area 30 m^2. Find the speed for maximum L/D at sea level.
+
+A wing of span 12 m and area 18 m^2 with e = 0.85 has CD0 = 0.022. Find (L/D)max.
+
+A water manometer connected to a Pitot-static tube shows a height difference of 5 cm at sea level. What is the airspeed?
+
+An airfoil in a wind tunnel at 40 m/s has a lift per unit span of 800 N/m at sea level. Find the circulation.
+
+A circular cylinder is in potential flow. Find the pressure coefficient at theta = 30 degrees.
+
+An aircraft weighing 1200 kg with wing area 16 m^2 flies at 50 m/s at sea level. What is the lift coefficient?
+
+Find the stall speed of an aircraft at sea level with W = 12000 N, S = 20 m^2 and CLmax = 1.4.
+
+A small airplane flies at 150 knots at 10000 ft altitude. Find the equivalent airspeed.
+
+Find the angle of attack required for an airfoil with zero-lift angle -2 deg to produce cl = 0.8.

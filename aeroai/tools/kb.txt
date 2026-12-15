@@ -1,0 +1,223 @@
+# AeroAI knowledge base. Format: TOPIC|fact
+# Topics: ATMOS BERN AIRFOIL WING VISC SIMIL POT PERF COMPR
+ATMOS|In the standard atmosphere at sea level the pressure is 101325 Pa, the temperature is 288.15 K and the density is 1.225 kg/m^3.
+ATMOS|In English units, sea level standard density is 0.002377 slug/ft^3, pressure is 2116 lb/ft^2 and temperature is 518.7 R.
+ATMOS|In the troposphere, below 11 km, temperature decreases linearly with altitude at a lapse rate of 6.5 K per km.
+ATMOS|In the lower stratosphere, from 11 km to 20 km, temperature is constant at 216.65 K, an isothermal layer where pressure and density decrease exponentially.
+ATMOS|Air density decreases as altitude increases.
+ATMOS|Air pressure decreases as altitude increases.
+ATMOS|The equation of state for a perfect gas is p = rho R T, with R = 287 J/(kg K) for air.
+ATMOS|The hydrostatic equation dp = -rho g dh states that pressure decreases with height in a static fluid.
+ATMOS|Geopotential altitude accounts for the decrease of gravity with height and is used to build the standard atmosphere tables.
+ATMOS|Pressure altitude is the altitude in the standard atmosphere that matches the measured pressure; density altitude is the standard altitude that matches the actual density.
+ATMOS|On a hot day density altitude is higher than the actual altitude, so aircraft performance is reduced.
+ATMOS|The viscosity of air increases as temperature increases, following Sutherland's law, unlike liquids whose viscosity decreases with temperature.
+ATMOS|At sea level the dynamic viscosity of air is about 1.789e-5 kg/(m s) and the kinematic viscosity is about 1.46e-5 m^2/s.
+ATMOS|Kinematic viscosity is the dynamic viscosity divided by density, nu = mu / rho.
+ATMOS|Air is modeled as a continuum because the mean free path of the molecules is very small compared to the size of the body.
+ATMOS|The speed of sound in air is a = sqrt(gamma R T), which depends only on temperature; at sea level it is about 340 m/s.
+ATMOS|The ratio of specific heats for air is gamma = 1.4.
+BERN|Bernoulli's equation p + 1/2 rho V^2 = constant applies along a streamline for steady, inviscid, incompressible flow.
+BERN|Bernoulli's equation states that where velocity increases the static pressure decreases.
+BERN|For irrotational flow Bernoulli's equation holds between any two points in the flow, not only along one streamline.
+BERN|Bernoulli's equation is not valid for viscous flow inside a boundary layer or for compressible flow at high Mach number.
+BERN|The continuity equation for incompressible flow is A1 V1 = A2 V2, so velocity increases where area decreases.
+BERN|For compressible flow, continuity requires rho A V to be constant, which is the conservation of mass flow.
+BERN|Dynamic pressure is q = 1/2 rho V^2.
+BERN|Total or stagnation pressure equals static pressure plus dynamic pressure for incompressible flow, p0 = p + q.
+BERN|A Pitot tube measures total pressure; combined with a static port it measures airspeed through V = sqrt(2 (p0 - p) / rho).
+BERN|A Pitot-static tube measures the difference between total and static pressure, which equals dynamic pressure in low-speed flow.
+BERN|At a stagnation point the flow velocity is zero and the pressure equals the total pressure.
+BERN|The pressure coefficient is Cp = (p - p_inf) / q_inf.
+BERN|For incompressible flow the pressure coefficient can be written Cp = 1 - (V / V_inf)^2.
+BERN|At a stagnation point in incompressible flow the pressure coefficient is Cp = 1, its maximum possible value.
+BERN|A negative pressure coefficient means the local pressure is below freestream pressure and the local velocity is greater than freestream.
+BERN|A venturi is a converging-diverging duct; the throat has the smallest area, the highest velocity and the lowest pressure.
+BERN|In a low-speed wind tunnel the flow from the settling chamber accelerates through the contraction (nozzle) into the test section, where velocity is highest and pressure is lowest.
+BERN|A low-speed wind tunnel velocity can be found from the pressure difference across the contraction: V2 = sqrt(2 (p1 - p2) / (rho (1 - (A2/A1)^2))).
+BERN|The contraction ratio of a wind tunnel is the inlet area divided by the test section area, A1/A2.
+BERN|A U-tube manometer measures pressure difference through dp = rho_liquid g dh, where dh is the height difference of the liquid column.
+BERN|Equivalent airspeed is the speed at sea level that gives the same dynamic pressure: Ve = V sqrt(rho / rho_sl).
+BERN|An airspeed indicator calibrated for sea level density reads equivalent airspeed in low-speed flight; true airspeed is higher at altitude.
+BERN|Streamlines are curves that are everywhere tangent to the velocity vector; in steady flow streamlines, pathlines and streaklines coincide.
+BERN|In steady flow the flow properties at a point do not change with time.
+BERN|The momentum equation applied to a fluid is Newton's second law; Euler's equation dp = -rho V dV is the inviscid momentum equation along a streamline.
+AIRFOIL|Lift is the component of the aerodynamic force perpendicular to the freestream (relative wind); drag is the component parallel to the freestream.
+AIRFOIL|The aerodynamic forces on a body come from only two sources: the pressure distribution and the shear stress distribution over the surface.
+AIRFOIL|The chord line is the straight line joining the leading edge and the trailing edge of an airfoil.
+AIRFOIL|The mean camber line lies halfway between the upper and lower surfaces; camber is the maximum distance between the mean camber line and the chord line.
+AIRFOIL|A symmetric airfoil has no camber, produces zero lift at zero angle of attack, and has a zero-lift angle of 0 degrees.
+AIRFOIL|A positively cambered airfoil produces positive lift at zero angle of attack and has a negative zero-lift angle of attack.
+AIRFOIL|Increasing camber increases the lift coefficient at a given angle of attack and increases the maximum lift coefficient.
+AIRFOIL|In the NACA four-digit series, for example NACA 2412, the first digit is maximum camber in percent chord, the second is the location of maximum camber in tenths of chord, and the last two are thickness in percent chord.
+AIRFOIL|Thin airfoil theory predicts a lift slope of 2 pi per radian, about 0.11 per degree, for any thin airfoil.
+AIRFOIL|Thin airfoil theory gives cl = 2 pi (alpha - alpha_L0) for a cambered airfoil.
+AIRFOIL|Thin airfoil theory shows that the aerodynamic center of a thin airfoil is at the quarter-chord point.
+AIRFOIL|For a symmetric airfoil the center of pressure is at the quarter chord and the moment coefficient about the quarter chord is zero.
+AIRFOIL|The aerodynamic center is the point about which the pitching moment coefficient does not change with angle of attack.
+AIRFOIL|The center of pressure is the point where the resultant aerodynamic force acts, so the moment about it is zero.
+AIRFOIL|For a cambered airfoil the center of pressure moves forward toward the quarter chord as angle of attack increases, and moves far aft at low lift.
+AIRFOIL|The center of pressure location is x_cp/c = 1/4 - cm_c/4 / cl.
+AIRFOIL|The lift coefficient increases linearly with angle of attack until near stall.
+AIRFOIL|Stall occurs when the flow separates from the upper surface at high angle of attack, causing lift to drop and drag to rise sharply.
+AIRFOIL|The maximum lift coefficient occurs at the stall angle of attack.
+AIRFOIL|Thin airfoils tend to stall from the leading edge abruptly, while thicker airfoils usually stall gradually from the trailing edge.
+AIRFOIL|Trailing-edge flaps increase camber, which increases the maximum lift coefficient and makes the zero-lift angle more negative, without changing the lift slope.
+AIRFOIL|Leading-edge slats and slots delay separation and increase the stall angle and the maximum lift coefficient.
+AIRFOIL|High-lift devices are used to reduce takeoff and landing speeds by increasing the maximum lift coefficient.
+AIRFOIL|The Kutta condition states that the flow leaves the sharp trailing edge smoothly, which fixes the circulation and therefore the lift.
+AIRFOIL|The lift slope of an airfoil is nearly independent of Reynolds number, but the maximum lift coefficient and drag depend strongly on Reynolds number.
+AIRFOIL|Airfoil profile drag is the sum of skin friction drag and pressure drag due to flow separation.
+AIRFOIL|Laminar flow airfoils (NACA 6-series) have a drag bucket of low drag over a small range of lift coefficient.
+AIRFOIL|Thin airfoil theory is valid for thin airfoils at small angles of attack in inviscid incompressible flow.
+AIRFOIL|The lift per unit span of an airfoil is L' = q c cl.
+AIRFOIL|The moment coefficient about the quarter chord for a cambered airfoil is negative, which is a nose-down moment.
+WING|A finite wing has wingtip vortices because high pressure air below the wing flows around the tips to the low pressure upper surface.
+WING|Wingtip vortices induce a downward velocity component, called downwash, at the wing.
+WING|Downwash tilts the local relative wind downward, reducing the effective angle of attack: alpha_eff = alpha - alpha_i.
+WING|Induced drag is caused by the downwash tilting the lift vector backward; it is drag due to lift.
+WING|Induced drag coefficient is CDi = CL^2 / (pi e AR).
+WING|Induced drag decreases as aspect ratio increases.
+WING|Induced drag increases with the square of the lift coefficient.
+WING|Induced drag is largest at low speed and high lift coefficient, such as during takeoff, landing and climb.
+WING|Induced drag force decreases as flight speed increases in level flight, varying as 1/V^2.
+WING|Aspect ratio is AR = b^2 / S, the span squared divided by wing area; for a rectangular wing it equals span divided by chord.
+WING|An elliptical lift distribution gives the minimum induced drag for a given lift and span, with span efficiency factor e = 1.
+WING|An elliptic lift distribution produces a constant downwash and constant induced angle of attack along the span.
+WING|For an elliptic wing the induced angle of attack is alpha_i = CL / (pi AR).
+WING|The span efficiency factor e is always less than or equal to 1; e = 1 only for an elliptic lift distribution.
+WING|A tapered wing with a taper ratio of about 0.3 to 0.4 gives a lift distribution close to elliptic.
+WING|The lift slope of a finite wing is less than that of its airfoil: a = a0 / (1 + a0 / (pi e AR)).
+WING|Lowering the aspect ratio reduces the lift slope of a finite wing, so a higher angle of attack is needed for the same lift.
+WING|As aspect ratio approaches infinity the finite wing behaves like the two-dimensional airfoil and induced drag goes to zero.
+WING|Prandtl's lifting-line theory models the finite wing as a bound vortex with trailing vortices, valid for high aspect ratio straight wings.
+WING|Winglets and endplates reduce the strength of tip vortices and reduce induced drag, effectively increasing aspect ratio.
+WING|The total drag coefficient of a finite wing is the profile drag coefficient plus the induced drag coefficient, CD = cd + CL^2/(pi e AR).
+WING|Swept wings delay compressibility effects but reduce the lift slope; at low speeds sweep is not needed.
+WING|Low aspect ratio wings stall at higher angles of attack than high aspect ratio wings.
+WING|Horseshoe vortex: by Helmholtz's theorems a vortex filament cannot end in the fluid, so the bound vortex continues as two trailing vortices.
+VISC|Viscosity is a fluid's resistance to shear; shear stress in a Newtonian fluid is tau = mu dV/dy.
+VISC|The no-slip condition states that the fluid velocity at a solid surface is zero relative to the surface.
+VISC|A boundary layer is the thin region near the surface where viscous effects are important and velocity rises from zero to the edge velocity.
+VISC|The boundary layer thickness grows with distance from the leading edge.
+VISC|The laminar boundary layer thickness on a flat plate is delta = 5.0 x / sqrt(Re_x).
+VISC|The turbulent boundary layer thickness on a flat plate is delta = 0.37 x / Re_x^0.2, which grows faster than a laminar boundary layer.
+VISC|Laminar skin friction coefficient for a flat plate is Cf = 1.328 / sqrt(Re_c) (Blasius solution).
+VISC|Turbulent skin friction coefficient for a flat plate is approximately Cf = 0.074 / Re_c^0.2.
+VISC|A turbulent boundary layer has higher skin friction drag than a laminar boundary layer at the same Reynolds number.
+VISC|A turbulent boundary layer resists flow separation better than a laminar boundary layer because it has more momentum near the wall.
+VISC|Transition from laminar to turbulent flow on a flat plate typically occurs near a critical Reynolds number of about 500000.
+VISC|Surface roughness, adverse pressure gradient and freestream turbulence promote early transition to turbulent flow.
+VISC|Skin friction coefficient decreases as Reynolds number increases.
+VISC|Flow separation is caused by an adverse pressure gradient, where pressure increases in the flow direction and slows the boundary layer.
+VISC|A favorable pressure gradient, pressure decreasing in the flow direction, keeps the boundary layer attached and delays transition.
+VISC|Pressure drag (form drag) is caused by flow separation producing a low pressure wake behind the body.
+VISC|The drag of a streamlined body such as an airfoil at low angle of attack is mostly skin friction drag.
+VISC|The drag of a bluff body such as a sphere or cylinder is mostly pressure drag caused by flow separation.
+VISC|The drag crisis: the drag coefficient of a sphere or cylinder drops sharply near Re = 300000 because the boundary layer becomes turbulent and separation moves aft.
+VISC|Dimples on a golf ball trip the boundary layer to turbulent, delaying separation and reducing pressure drag.
+VISC|Skin friction drag on a flat plate at zero angle of attack is Df = q S Cf for one side.
+VISC|The local skin friction coefficient for a laminar flat plate is cf = 0.664 / sqrt(Re_x).
+VISC|Total drag of a body is the sum of skin friction drag, pressure drag, and for lifting bodies induced drag.
+VISC|Inviscid flow theory cannot predict drag on a two-dimensional body because it neglects friction and separation.
+SIMIL|Reynolds number is Re = rho V c / mu, the ratio of inertial forces to viscous forces.
+SIMIL|Mach number is M = V / a, the ratio of flow speed to the speed of sound, a measure of compressibility.
+SIMIL|Two flows are dynamically similar when the bodies are geometrically similar and the Reynolds and Mach numbers are the same; then CL, CD and Cp are equal.
+SIMIL|By dimensional analysis (Buckingham pi theorem) the force coefficients depend only on the similarity parameters Reynolds number and Mach number.
+SIMIL|Lift coefficient is defined as CL = L / (q S) and drag coefficient as CD = D / (q S).
+SIMIL|Force coefficients are dimensionless so that results from wind tunnel models can be applied to full-size aircraft.
+SIMIL|To match Reynolds number with a smaller wind tunnel model, the tunnel speed must be increased or the air density increased, as in a pressurized tunnel.
+SIMIL|Increasing velocity, density or length increases Reynolds number; increasing viscosity decreases it.
+SIMIL|High Reynolds number flows are dominated by inertia and are more likely to be turbulent; low Reynolds number flows are dominated by viscosity.
+SIMIL|The moment coefficient is cm = M' / (q c^2) for an airfoil per unit span.
+SIMIL|Wind tunnel walls cause blockage and wall interference that must be corrected in measurements.
+SIMIL|Flow visualization techniques include smoke, tufts, oil flow and dye in water tunnels.
+POT|Potential flow is inviscid, incompressible and irrotational, and the velocity potential satisfies Laplace's equation.
+POT|Because Laplace's equation is linear, elementary flows can be superimposed to build complex flows.
+POT|The elementary flows are the uniform flow, source, sink, doublet and vortex.
+POT|A source plus a uniform flow forms a semi-infinite body (Rankine half body); a source and sink pair plus uniform flow forms a Rankine oval.
+POT|A doublet in a uniform flow produces the nonlifting flow over a circular cylinder.
+POT|Adding a vortex to the doublet and uniform flow gives the lifting flow over a spinning cylinder with circulation.
+POT|The Kutta-Joukowski theorem states that lift per unit span equals L' = rho V Gamma for any two-dimensional body with circulation Gamma.
+POT|Circulation is the line integral of velocity around a closed curve; lift is directly proportional to circulation.
+POT|d'Alembert's paradox: inviscid potential flow predicts zero drag on a two-dimensional body.
+POT|For nonlifting flow over a circular cylinder the surface pressure coefficient is Cp = 1 - 4 sin^2(theta).
+POT|On a circular cylinder in potential flow the maximum surface velocity is 2 V_inf at theta = 90 degrees, where Cp = -3.
+POT|Nonlifting flow over a cylinder produces zero lift and zero drag because the pressure distribution is symmetric.
+POT|The Magnus effect is the lift generated by a spinning cylinder or ball due to circulation.
+POT|Vorticity is twice the angular velocity of a fluid element; irrotational flow has zero vorticity.
+POT|The stream function is constant along a streamline, and the difference in stream function between two streamlines equals the volume flow between them.
+POT|Lines of constant velocity potential (equipotential lines) are perpendicular to streamlines.
+POT|The vortex panel method models an airfoil surface with vortex sheets to compute the pressure distribution and lift numerically.
+POT|Kelvin's circulation theorem: when an airfoil starts moving, a starting vortex is shed with circulation equal and opposite to the bound vortex circulation.
+PERF|The drag polar is CD = CD0 + K CL^2, where K = 1/(pi e AR).
+PERF|In steady level flight lift equals weight and thrust equals drag.
+PERF|Maximum lift-to-drag ratio occurs when the zero-lift (parasite) drag equals the induced drag.
+PERF|The maximum lift-to-drag ratio is (L/D)max = 1 / (2 sqrt(K CD0)) = 1/2 sqrt(pi e AR / CD0).
+PERF|Increasing aspect ratio increases the maximum lift-to-drag ratio.
+PERF|Minimum thrust required occurs at the speed for maximum L/D, where CL = sqrt(CD0 / K).
+PERF|Minimum power required occurs where induced drag equals three times the parasite drag, at a lower speed than minimum drag.
+PERF|Power required is PR = D V = T V for level flight.
+PERF|Parasite drag increases with the square of velocity, while induced drag decreases with velocity; total drag has a minimum.
+PERF|Stall speed is Vstall = sqrt(2 W / (rho S CLmax)).
+PERF|Stall speed increases with weight and altitude (lower density) and decreases with higher maximum lift coefficient or larger wing area.
+PERF|Wing loading is weight divided by wing area, W/S; higher wing loading increases stall speed.
+PERF|In a power-off glide the minimum glide angle occurs at maximum L/D, with tan(theta) = 1/(L/D).
+PERF|The maximum glide range from altitude h is R = h (L/D)max, independent of weight.
+PERF|Rate of climb is R/C = (power available - power required) / W, the excess power divided by weight.
+PERF|The absolute ceiling is the altitude where the maximum rate of climb is zero.
+PERF|Ground effect reduces induced drag when the wing is within about one span of the ground.
+PERF|To fly at higher altitude at the same lift coefficient an airplane must fly at a higher true airspeed because density is lower.
+PERF|For a propeller airplane maximum endurance occurs at minimum power required and maximum range occurs at maximum L/D.
+PERF|In a level turn the load factor n = L/W = 1/cos(bank angle), and the stall speed increases by sqrt(n).
+COMPR|Flow with Mach number below about 0.3 can be treated as incompressible because density changes are less than about 5 percent.
+COMPR|Low-speed aerodynamics assumes incompressible flow, so density is constant throughout the flow field.
+COMPR|The Prandtl-Glauert rule corrects the incompressible pressure coefficient for compressibility: Cp = Cp0 / sqrt(1 - M^2).
+COMPR|The Prandtl-Glauert correction also applies to the lift coefficient and lift slope in subsonic flow, both increasing with Mach number.
+COMPR|The critical Mach number is the freestream Mach number at which sonic flow first appears somewhere on the airfoil.
+COMPR|Thinner airfoils have higher critical Mach numbers.
+COMPR|Above the drag-divergence Mach number the drag coefficient rises sharply due to shock waves.
+COMPR|For compressible flow the Pitot tube requires the isentropic relation instead of Bernoulli's equation to compute airspeed.
+WING|Increasing aspect ratio increases the lift slope of a finite wing toward the airfoil value of 2 pi per radian.
+WING|At the same angle of attack a finite wing has a lower lift coefficient than its airfoil because downwash reduces the effective angle of attack.
+AIRFOIL|Deploying trailing-edge flaps makes the zero-lift angle of attack more negative and shifts the lift curve up and to the left.
+VISC|Laminar boundary layers have lower skin friction but separate more easily than turbulent boundary layers.
+PERF|Increasing weight increases the stall speed and the speed for minimum drag.
+PERF|At higher altitude the true airspeed at stall increases, but the equivalent airspeed at stall stays the same.
+ATMOS|The speed of sound decreases with altitude in the troposphere, up to 11 km, because the temperature decreases.
+BERN|A Pitot tube faces into the flow so that the air is brought to rest at its opening, measuring stagnation pressure.
+SIMIL|Wind tunnel tests at the flight Reynolds number reproduce the boundary layer behavior and stall characteristics of the full-size aircraft.
+AIRFOIL|Increasing airfoil thickness generally increases the maximum lift coefficient up to about 12 to 15 percent thickness, and increases pressure drag.
+WING|Washout, twisting the wing tip nose down, makes the wing root stall first so the ailerons stay effective.
+POT|A source has velocity directed radially outward and a sink radially inward, with strength equal to the volume flow rate per unit depth.
+POT|A point vortex has circular streamlines with velocity inversely proportional to the distance from its center; it is irrotational everywhere except the center.
+PERF|The minimum power required occurs at a lower speed than the minimum drag speed.
+COMPR|At low Mach numbers compressibility corrections are negligible, so the incompressible Bernoulli equation gives accurate airspeeds.
+AIRFOIL|Near stall the lift coefficient reaches its maximum value and then drops as the angle of attack increases further.
+AIRFOIL|Lift is produced mainly by the pressure difference between the lower and upper surfaces; shear stress contributes mostly to drag.
+AIRFOIL|The upper surface of a lifting airfoil has lower pressure and higher velocity than the lower surface.
+AIRFOIL|The pressure coefficient distribution on an airfoil shows a suction peak near the leading edge on the upper surface at positive angle of attack.
+AIRFOIL|The angle of attack is the angle between the chord line and the relative wind (freestream velocity).
+AIRFOIL|The pitching moment coefficient about the aerodynamic center is constant, and for a symmetric airfoil it is zero.
+WING|A wing with a higher aspect ratio has a steeper lift curve.
+WING|High aspect ratio wings are structurally heavier because of the larger bending moment at the root.
+WING|The effective angle of attack seen by the airfoil sections of a finite wing is smaller than the geometric angle of attack.
+VISC|The boundary layer is thicker for lower Reynolds number and thinner for higher Reynolds number at the same location.
+VISC|Shear stress at the wall is larger in a turbulent boundary layer because the velocity gradient at the wall is steeper.
+SIMIL|In a wind tunnel the model is held fixed and the air moves, which gives the same aerodynamic forces as the model moving through still air.
+PERF|In a level turn the airplane must generate lift greater than its weight, so it flies at a higher lift coefficient or speed.
+PERF|Flaps are deployed for landing to reduce stall speed so the airplane can approach and touch down at a lower speed.
+PERF|Takeoff and landing distances increase at high altitude and on hot days because the air density is lower.
+BERN|Bernoulli's principle explains why the static pressure in the test section of a wind tunnel is lower than in the settling chamber.
+BERN|The total pressure is constant throughout an inviscid, incompressible flow that starts from a uniform reservoir.
+POT|Flow over a lifting cylinder has two stagnation points that move toward the bottom as circulation increases.
+COMPR|Density changes are small at low Mach number because the pressure changes are small compared to the absolute pressure.
+BERN|The test section of a low-speed wind tunnel has the highest velocity and the lowest static pressure in the tunnel circuit.
+BERN|The settling chamber of a low-speed wind tunnel has the lowest velocity, where screens and honeycombs reduce turbulence.
+BERN|The diffuser after the test section slows the flow down and recovers static pressure before the fan.
+WING|A wing stalls when its angle of attack exceeds the stall angle, the flow separates from the upper surface, and lift drops suddenly.
+AIRFOIL|A wing generates lift by turning the flow downward; the flow speeds up over the upper surface, lowering its pressure relative to the lower surface.
+AIRFOIL|The equal transit time explanation of lift is wrong; air over the upper surface actually reaches the trailing edge before the air below.
+WING|Wingtip vortices form because air flows from the high pressure lower surface around the wingtip to the low pressure upper surface.
+VISC|A boundary layer forms because viscosity and the no-slip condition slow the fluid next to the surface.
+BERN|An airspeed indicator works by measuring the difference between Pitot (total) pressure and static pressure, which is the dynamic pressure.

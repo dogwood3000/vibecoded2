@@ -1,0 +1,63 @@
+A wing with area 16 m^2 and aspect ratio 8 flies at 60 m/s at sea level with CL = 0.5 and e = 0.9. Find the lift and the induced drag.
+
+Calculate the Reynolds number for an airfoil with chord 1.5 m in a flow of 40 m/s at sea level.
+
+An airplane weighing 10000 N has a wing area of 15 m^2 and CLmax = 1.6. What is the stall speed at an altitude of 2000 m?
+
+A Pitot tube measures a total pressure of 102000 Pa where the static pressure is 101325 Pa at sea level. Find the velocity.
+
+A venturi has an inlet area of 0.5 m^2 and a throat area of 0.25 m^2. The inlet velocity is 10 m/s and inlet pressure is 101000 Pa. Density 1.225 kg/m^3. Find the throat velocity and throat pressure.
+
+For a NACA 2412 airfoil at an angle of attack of 4 degrees, find the lift coefficient and the moment coefficient.
+
+The drag polar is CD = 0.025 + 0.045 CL^2. Find the maximum lift-to-drag ratio.
+
+An airplane weighs 2950 lb, wing area 174 ft^2, flying at 120 mph at sea level. Find the lift coefficient.
+
+Laminar flow over a flat plate 2 m long at 10 m/s at sea level. Find the boundary layer thickness at the trailing edge and the skin friction coefficient.
+
+Find the lift per unit span for an airfoil with circulation 20 m^2/s at a freestream velocity of 50 m/s at sea level.
+
+A rectangular wing has a span of 10 m and a chord of 1.6 m, with an airfoil lift slope of 0.1 per degree. Find the lift slope of the wing (e = 0.95).
+
+A glider with (L/D)max = 30 is at an altitude of 1500 m. What is the maximum glide range?
+
+The pressure at a point on an airfoil is 100500 Pa when the freestream pressure is 101325 Pa and freestream velocity 60 m/s at sea level. Find the pressure coefficient.
+
+As aspect ratio increases, induced drag:
+A) increases
+B) decreases
+C) stays the same
+D) becomes negative
+
+Where is the aerodynamic center of a thin airfoil according to thin airfoil theory? A) leading edge B) quarter chord C) half chord D) trailing edge
+
+Which of the following is NOT true for Bernoulli's equation?
+A) it applies to inviscid flow
+B) it applies to incompressible flow
+C) it is valid inside the boundary layer
+D) it applies along a streamline
+
+Air at sea level flows at 50 m/s. What is the dynamic pressure?
+A) 1531 Pa
+B) 3062 Pa
+C) 765 Pa
+D) 1225 Pa
+
+A turbulent boundary layer compared to a laminar one has:
+A) lower skin friction
+B) higher skin friction
+C) no skin friction
+D) the same skin friction
+
+What does the Kutta condition state? A) flow leaves the trailing edge smoothly B) lift is zero C) circulation is zero D) drag is zero
+
+Why does a turbulent boundary layer resist separation?
+
+What happens to stall speed when altitude increases? A) it decreases B) it increases C) it stays the same
+
+Flow can be treated as incompressible below a Mach number of about: A) 0.3 B) 0.8 C) 1.0 D) 2.0
+
+An elliptic wing with AR = 7 operates at CL = 0.8. Find the induced angle of attack and the induced drag coefficient.
+
+A wind tunnel has a contraction ratio of 9. The pressure difference between the settling chamber and the test section is 1200 Pa at sea level. Find the test section velocity.

@@ -1,0 +1,39 @@
+Which part of a venturi has the lowest pressure? A) inlet B) throat C) exit D) all equal
+
+The no-slip condition means the fluid velocity at the wall is: A) zero B) equal to freestream C) maximum D) supersonic
+
+Increasing the span efficiency factor e will: A) increase induced drag B) decrease induced drag C) not affect induced drag
+
+Which flow is irrotational? A) potential flow B) boundary layer flow C) wake flow D) turbulent flow
+
+Kinematic viscosity is defined as: A) dynamic viscosity divided by density B) density divided by viscosity C) pressure times viscosity D) velocity times length
+
+What causes pressure drag on a bluff body? A) flow separation creating a low pressure wake B) the no-slip condition only C) wingtip vortices D) compressibility
+
+A symmetric airfoil at zero angle of attack produces: A) positive lift B) negative lift C) zero lift D) maximum lift
+
+The Kutta-Joukowski theorem relates lift to: A) circulation B) viscosity C) temperature D) Mach number
+
+An adverse pressure gradient tends to: A) cause separation B) prevent separation C) laminarize the flow D) reduce drag
+
+As a wing approaches stall, the lift coefficient: A) increases linearly forever B) reaches a maximum and then drops C) becomes zero immediately
+
+In steady level flight thrust equals: A) lift B) weight C) drag D) zero
+
+Which wind tunnel section has the highest velocity? A) settling chamber B) test section C) diffuser D) fan
+
+The Prandtl-Glauert rule is used to correct for: A) viscosity B) compressibility C) gravity D) wall effects
+
+Winglets are used to: A) reduce induced drag B) increase skin friction C) increase weight D) reduce lift
+
+Lift on an airfoil is mainly produced by: A) the pressure difference between upper and lower surfaces B) skin friction C) the weight of the air D) engine thrust
+
+Equivalent airspeed is: A) the sea level speed with the same dynamic pressure B) the true airspeed at altitude C) the speed of sound D) the ground speed
+
+Transition from laminar to turbulent flow on a flat plate occurs at a Reynolds number of about: A) 500 B) 5000 C) 500000 D) 5 billion
+
+Doublet plus uniform flow represents flow over a: A) circular cylinder B) flat plate C) half body D) airfoil with camber
+
+The maximum lift-to-drag ratio of an airplane increases when: A) aspect ratio increases B) zero-lift drag increases C) span efficiency decreases
+
+Air density at higher altitude is: A) higher B) lower C) the same
